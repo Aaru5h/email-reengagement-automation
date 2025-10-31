@@ -1,0 +1,4 @@
+Email,First Name,Last Activity Date,verification_status
+john.doe@gmail.com,John,2022-06-15,invalid
+jane@company.com,Jane,2021-11-20,invalid
+mark@gmail.com,Mark,2022-05-02,invalid
